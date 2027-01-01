@@ -2,7 +2,7 @@
 Auth::require('superadmin');
 
 define('CC_LATEST_VERSION', '1.4.0');
-define('CC_GITHUB_REPO',    'DevHBB/CMS_Club');
+define('CC_GITHUB_REPO',    'DevHBB/ClubCMS_Template');
 define('CC_GITHUB_API',     'https://api.github.com/repos/'.CC_GITHUB_REPO.'/releases/latest');
 define('CC_GITHUB_ZIP',     'https://github.com/'.CC_GITHUB_REPO.'/archive/refs/heads/main.zip');
 
